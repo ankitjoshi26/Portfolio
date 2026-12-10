@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{@apply bg-chalk text-ink font-body antialiased overflow-x-hidden}
+.grid-bg{background-image:linear-gradient(rgba(18,26,51,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(18,26,51,.06) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse at 50% 35%,#000 25%,transparent 75%);mask-image:radial-gradient(ellipse at 50% 35%,#000 25%,transparent 75%)}
+:focus-visible{outline:2px solid #3347FF;outline-offset:3px}
