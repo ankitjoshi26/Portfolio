@@ -44,7 +44,7 @@ export const projects = [
     tech: ["React", "JavaScript", "Tailwind CSS"],
     github: "https://github.com/ankitjoshi26/Employee-Management-System",
     live: "https://employee-management-system-indol-gamma.vercel.app/",
-    image: "./public/Images/employee.jpeg",
+    image: "/Images/employee.jpeg",
     colors: ["#7C3AED", "#3347FF"]
   },
   {
@@ -54,7 +54,7 @@ export const projects = [
     tech: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/ankitjoshi26/Kanban-Board",
     live: "https://ankitjoshi26.github.io/Kanban-Board/",
-    image: "./public/Images/kanban.png",
+    image: "/Images/kanban.png",
     colors: ["#0EA5E9", "#14C8A0"]
   },
   {
@@ -64,7 +64,7 @@ export const projects = [
     tech: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/ankitjoshi26/Product-Filter-and-Search",
     live: "https://ankitjoshi26.github.io/Product-Filter-and-Search/",
-    image: "./public/Images/product.png",
+    image: "/Images/product.png",
     colors: ["#14B8A6", "#3347FF"]
   },
   {
@@ -74,7 +74,7 @@ export const projects = [
     tech: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/ankitjoshi26/Quiz-Website",
     live: "https://ankitjoshi26.github.io/Quiz-Website/",
-    image: "./public/Images/quiz.jpeg",
+    image: "/Images/quiz.jpeg",
     colors: ["#7C3AED", "#EC4899"]
   },
   {
@@ -84,7 +84,7 @@ export const projects = [
     tech: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/ankitjoshi26/Music-player",
     live: "https://ankitjoshi26.github.io/Music-player/",
-    image: "./public/Images/music.jpeg",
+    image: "/Images/music.jpeg",
     colors: ["#EC4899", "#7C3AED"]
   },
   {
@@ -94,7 +94,7 @@ export const projects = [
     tech: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/ankitjoshi26/Snake-Game",
     live: "https://ankitjoshi26.github.io/Snake-Game/",
-    image: "./public/Images/snake.jpeg",
+    image: "/Images/snake.jpeg",
     colors: ["#14C8A0", "#161E3D"]
   },
   {
@@ -104,7 +104,7 @@ export const projects = [
     tech: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/ankitjoshi26/Calculator",
     live: "https://ankitjoshi26.github.io/Calculator/",
-    image: "./public/Images/calculator.jpg",
+    image: "/Images/calculator.jpg",
     colors: ["#0EA5E9", "#14C8A0"]
   },
   {
@@ -114,7 +114,7 @@ export const projects = [
     tech: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/ankitjoshi26/Password-generator",
     live: "https://ankitjoshi26.github.io/Password-generator/",
-    image: "./public/Images/password.jpeg",
+    image: "/Images/password.jpeg",
     colors: ["#EC4899", "#7C3AED"]
   },
   {
@@ -124,7 +124,7 @@ export const projects = [
     tech: ["HTML", "CSS", "JavaScript"],
     github: "https://github.com/ankitjoshi26/Digital-Clock",
     live: "https://ankitjoshi26.github.io/Digital-Clock/",
-    image: "./public/Images/clock.jpg",
+    image: "/Images/clock.jpg",
     colors: ["#3347FF", "#14C8A0"]
   }
 ];
