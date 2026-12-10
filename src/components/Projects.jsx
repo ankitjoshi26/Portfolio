@@ -7,7 +7,7 @@ const Link = ({ href, icon: Icon, label }) => href
   : <span className="inline-flex items-center gap-1.5 text-sm opacity-40"><Icon size={16} />{label} soon</span>;
 export default function Projects() {
   return (
-    <Section id="projects" title="Selected projects" intro="Things I've built and am building. Swap in your own in data/portfolio.js." className="bg-white">
+    <Section id="projects" title="Selected projects" intro="Things I've built and am building." className="bg-white">
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {projects.map((p, i) => (
           <Reveal key={p.title} delay={(i % 3) * 0.1}>
